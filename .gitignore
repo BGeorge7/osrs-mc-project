@@ -1,0 +1,17 @@
+# Gradle and generated output
+.gradle/
+build/
+run/
+
+# IDE output
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+bin/
+out/
+*.iml
+
+# Generated local logs
+runclient.*.log
